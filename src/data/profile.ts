@@ -13,13 +13,14 @@ export type LinkItem = {
 };
 
 export const profile: Profile = {
-  name: "김클로",
-  bio: "세계 최강 바이브코더",
-  imageUrl: "/profile.svg",
+  name: "김개발",
+  bio: "풀스택 개발자 | 요즘에는 AI 개발에 관심이 많아요",
+  // 화면에 최대 176px로 표시되므로 같은 크기로 받습니다.
+  imageUrl: "https://placehold.co/176x176/orange/white",
 };
 
 export const links: LinkItem[] = [
-  { id: "github", title: "GitHub", url: "https://github.com" },
-  { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com" },
-  { id: "blog", title: "Blog", url: "https://example.com" },
+  { id: "github", title: "🔵 깃허브", url: "https://github.com/clclco" },
+  { id: "blog", title: "🟩 블로그", url: "https://naver.com" },
+  { id: "email", title: "🔺 이메일", url: "mailto:clclco@clclco.com" },
 ];
